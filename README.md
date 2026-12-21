@@ -1,6 +1,8 @@
 # REDLIGHT — the clue only exists once you develop it: 1 room · 3 locks · 27 hotspots · 24 negatives · 4 light modes · 740,880,000 lock combinations
 
 [![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/Cm11w/best-escape-room-game-20261221/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/Cm11w/best-escape-room-game-20261221/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 You are locked in a photographic darkroom at 11:58 pm. One room, one frame, three chained
 locks — and the keypad code does not exist anywhere in the room until you develop it yourself.
